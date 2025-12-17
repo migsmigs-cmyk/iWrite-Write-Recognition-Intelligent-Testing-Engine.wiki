@@ -1,1 +1,3 @@
-Welcome to the iWrite-Write-Recognition-Intelligent-Testing-Engine wiki!
+**Project Title:** Automated Letter-Level Handwriting Analysis for Objective Assessment of Handwriting Components
+**Authors:** Joseph Den T. Amores and Antonio Miguel C. Frias
+**Affiliation:** MS Electronics Engineering – Computer Vision Capstone Project
