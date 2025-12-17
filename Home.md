@@ -3,3 +3,6 @@
 **Authors:** Joseph Den T. Amores and Antonio Miguel C. Frias
 
 **Affiliation:** MS Electronics Engineering – Computer Vision Capstone Project
+
+## Project Overview
+### This project presents an end-to-end computer vision system for automated handwriting analysis based on the Minnesota Handwriting Assessment (MHA) framework. The system performs letter-level detection and classification to objectively identify handwriting errors related to legibility, form, alignment, size, and spacing.
